@@ -1,0 +1,6 @@
+#!/usr/local/bin/python3 -I
+"""Thay cho java khi phân tích trên Cloud: bỏ quyền rồi chạy bộ trích xuất. Xem backend/app/sandbox.py."""
+import sys
+sys.path.insert(0, "/app/backend")
+from app.sandbox import java_exec
+java_exec(sys.argv[1:], "/opt/java/openjdk/bin/java")

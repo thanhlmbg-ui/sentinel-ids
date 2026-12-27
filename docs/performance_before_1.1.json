@@ -1,0 +1,54 @@
+{
+ "machine": {
+  "cpu_logical": 12,
+  "ram_gb": 15.7
+ },
+ "file": {
+  "mb": 47.8,
+  "packets": 200000,
+  "flows": 100000
+ },
+ "upload_s": 0.81,
+ "job_wall_s": 24.2,
+ "stage_seconds": {
+  "VALIDATING": 0.057,
+  "CONVERTING": 0.573,
+  "EXTRACTING": 3.992,
+  "MAPPING": 1.624,
+  "PREPROCESSING": 5.089,
+  "PREDICTING": 4.904,
+  "GENERATING_ALERTS": 6.376
+ },
+ "peak_rss_mb": {
+  "python": 459,
+  "conhost": 8,
+  "java": 796
+ },
+ "cpu_s": {
+  "conhost": 0.0,
+  "python": 24.3,
+  "java": 5.8
+ },
+ "api_ms_while_running": {
+  "median": 5,
+  "max": 14
+ },
+ "api_ms_median": {
+  "/dashboard/summary": 266,
+  "/flows?page=1": 151,
+  "/flows?page=4000": 309,
+  "/flows?sort=-bytes_per_s": 33,
+  "/flows?ip=10.0.0.9": 68,
+  "/predictions?result=BENIGN": 14,
+  "/alerts": 21,
+  "/flows/ips": 195,
+  "/flows/ips/graph": 152,
+  "/models": 4
+ },
+ "export_predictions": {
+  "mb": 30.4,
+  "s": 6.1
+ },
+ "db_mb": 39,
+ "delete_s": 1.4
+}

@@ -1,0 +1,23 @@
+.env
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.pyc
+storage/
+backend/htmlcov/
+frontend/dist/
+tests/e2e/.auth/
+test-results/
+playwright-report/
+# dữ liệu mạng và dữ liệu lớn
+*.pcap
+*.pcapng
+!demo/synthetic_*.pcap
+*.db
+*.db-*
+CIC_IDS_2017 Dataset/
+IDS/
+poc/tools/
+poc/outputs/
+poc/samples/

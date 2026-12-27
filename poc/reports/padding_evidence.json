@@ -1,0 +1,53 @@
+{
+ "20": {
+  "flows": 434060,
+  "expected_padding": 6,
+  "fwd_min_len_top": {
+   "6": 358099,
+   "0": 69292,
+   "1375": 3218,
+   "31": 1323
+  },
+  "flows_min_len_eq_padding": 358099,
+  "flows_0<min_len<padding": 194
+ },
+ "24": {
+  "flows": 141075,
+  "expected_padding": 2,
+  "fwd_min_len_top": {
+   "2": 141075
+  },
+  "flows_min_len_eq_padding": 141075,
+  "flows_0<min_len<padding": 0
+ },
+ "32": {
+  "flows": 363830,
+  "expected_padding": 0,
+  "fwd_min_len_top": {
+   "0": 356149,
+   "37": 3828,
+   "8": 1556,
+   "31": 334
+  },
+  "flows_min_len_eq_padding": 356149,
+  "flows_0<min_len<padding": 0
+ },
+ "40": {
+  "flows": 86775,
+  "expected_padding": 0,
+  "fwd_min_len_top": {
+   "0": 86775
+  },
+  "flows_min_len_eq_padding": 86775,
+  "flows_0<min_len<padding": 0
+ },
+ "44": {
+  "flows": 198,
+  "expected_padding": 0,
+  "fwd_min_len_top": {
+   "0": 198
+  },
+  "flows_min_len_eq_padding": 198,
+  "flows_0<min_len<padding": 0
+ }
+}

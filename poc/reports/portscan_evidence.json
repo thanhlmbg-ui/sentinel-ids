@@ -1,0 +1,57 @@
+{
+ "padded_like_cic": {
+  "non_time_features": 50,
+  "identical_rows_in_portscan_csv": 77955,
+  "labels_of_identical_rows": {
+   "PortScan": 77955
+  },
+  "Random Forest": {
+   "PORTSCAN": 300
+  },
+  "Decision Tree": {
+   "PORTSCAN": 300
+  },
+  "Random Forest_if_flags_mapped_by_name": {
+   "PORTSCAN": 300
+  },
+  "Decision Tree_if_flags_mapped_by_name": {
+   "BENIGN": 300
+  }
+ },
+ "no_padding_like_local_capture": {
+  "non_time_features": 50,
+  "identical_rows_in_portscan_csv": 0,
+  "labels_of_identical_rows": {},
+  "Random Forest": {
+   "BENIGN": 300
+  },
+  "Decision Tree": {
+   "BENIGN": 300
+  },
+  "Random Forest_if_flags_mapped_by_name": {
+   "BENIGN": 300
+  },
+  "Decision Tree_if_flags_mapped_by_name": {
+   "BENIGN": 300
+  }
+ },
+ "no_padding_with_normalize_padding": {
+  "non_time_features": 50,
+  "identical_rows_in_portscan_csv": 77955,
+  "labels_of_identical_rows": {
+   "PortScan": 77955
+  },
+  "Random Forest": {
+   "PORTSCAN": 300
+  },
+  "Decision Tree": {
+   "PORTSCAN": 300
+  },
+  "Random Forest_if_flags_mapped_by_name": {
+   "PORTSCAN": 300
+  },
+  "Decision Tree_if_flags_mapped_by_name": {
+   "BENIGN": 300
+  }
+ }
+}

@@ -1,0 +1,10 @@
+# ML: phải khớp model đã lưu (scikit-learn 1.9.1). requirements.txt là bản khóa đầy đủ.
+-r ../poc/requirements.txt
+fastapi
+uvicorn
+sqlalchemy
+alembic
+pydantic-settings
+argon2-cffi
+reportlab
+httpx

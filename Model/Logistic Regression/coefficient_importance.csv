@@ -1,0 +1,71 @@
+Feature,Mean_Absolute_Coefficient
+min_seg_size_forward,0.24436365
+Init_Win_bytes_backward,0.20671079
+Init_Win_bytes_forward,0.18155916
+PSH Flag Count,0.16036531
+Down/Up Ratio,0.15517275
+URG Flag Count,0.14175835
+Fwd Packet Length Max,0.13555612
+ACK Flag Count,0.1243318
+Destination Port,0.11379116
+Bwd Packet Length Std,0.10835092
+Bwd Packet Length Max,0.105059296
+Avg Bwd Segment Size,0.09313604
+Bwd Packet Length Mean,0.09313604
+Packet Length Std,0.09173485
+Average Packet Size,0.09146118
+Fwd PSH Flags,0.08995608
+SYN Flag Count,0.08995608
+Max Packet Length,0.089365005
+Fwd Packet Length Std,0.085864514
+Packet Length Mean,0.085218646
+Bwd IAT Total,0.082629554
+Min Packet Length,0.08168071
+Flow IAT Mean,0.07876801
+Fwd IAT Std,0.07478505
+Packet Length Variance,0.072248735
+Avg Fwd Segment Size,0.07158102
+Fwd Packet Length Mean,0.07158102
+Fwd IAT Total,0.07059826
+Bwd IAT Std,0.06979416
+Flow Duration,0.068300895
+Active Mean,0.06703265
+Bwd Packets/s,0.06623636
+Flow IAT Std,0.06600483
+Bwd Packet Length Min,0.065491065
+Active Min,0.06495825
+Flow IAT Max,0.06426174
+Subflow Fwd Bytes,0.06096638
+Total Length of Fwd Packets,0.060828004
+Fwd IAT Max,0.060464766
+Bwd IAT Mean,0.056303002
+Fwd IAT Min,0.05626242
+Bwd IAT Max,0.055452306
+Active Max,0.05472438
+Idle Mean,0.053539388
+Idle Max,0.05240887
+Idle Min,0.051787138
+Fwd IAT Mean,0.050642826
+FIN Flag Count,0.050508127
+Fwd Packet Length Min,0.04929339
+Idle Std,0.048856143
+Flow IAT Min,0.046708677
+Active Std,0.037619036
+Bwd IAT Min,0.035822455
+Flow Packets/s,0.03144898
+Fwd Packets/s,0.025848728
+Fwd Header Length.1,0.023485744
+Fwd Header Length,0.023485744
+Total Fwd Packets,0.016397238
+Subflow Fwd Packets,0.016397238
+Bwd Header Length,0.015078643
+Total Length of Bwd Packets,0.012683232
+Subflow Bwd Bytes,0.012683171
+Total Backward Packets,0.010531825
+Subflow Bwd Packets,0.010531825
+Flow Bytes/s,0.0062972414
+act_data_pkt_fwd,0.0041833227
+RST Flag Count,0.0023720225
+ECE Flag Count,0.0023706323
+Fwd URG Flags,0.0008450186
+CWE Flag Count,0.0008450186

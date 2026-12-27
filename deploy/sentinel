@@ -1,0 +1,3 @@
+#!/bin/sh
+# Lệnh quản trị trong container: sentinel status | backup | restore --file F | reset-admin --username U
+exec /app/deploy/entrypoint.sh "$@"

@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f1f5f9; --sidebar: #ffffff; --surface: #ffffff; --raised: #f1f5f9; --border: #dbe3ec;
+  --primary: #2563eb; --solid: #2563eb; --success: #047857; --warning: #b45309; --danger: #dc2626; --high: #c2410c;
+  --text: #0f172a; --muted: #475569; --benign: #2563eb; --attack: #dc2626;
+}
+.dark {
+  --bg: #0b1120; --sidebar: #0f172a; --surface: #151e30; --raised: #1c2740; --border: #263449;
+  --primary: #3b82f6; --solid: #2563eb; --success: #10b981; --warning: #f59e0b; --danger: #ef4444; --high: #f97316;
+  --text: #f1f5f9; --muted: #94a3b8; --benign: #3b82f6; --attack: #ef4444;
+}
+@theme inline {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --color-bg: var(--bg); --color-sidebar: var(--sidebar); --color-surface: var(--surface); --color-raised: var(--raised); --color-border: var(--border);
+  --color-primary: var(--primary); --color-solid: var(--solid); --color-success: var(--success); --color-warning: var(--warning); --color-danger: var(--danger); --color-high: var(--high);
+  --color-text: var(--text); --color-muted: var(--muted);
+}
+@layer base {
+  * { border-color: var(--border); }
+  html { color-scheme: light; } html.dark { color-scheme: dark; }
+  body { background: var(--bg); color: var(--text); font-family: var(--font-sans); font-size: 14px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  button { cursor: pointer; } button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+  ::selection { background: color-mix(in srgb, var(--primary) 35%, transparent); }
+}
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+@media print {
+  html, html.dark { color-scheme: light; --bg: #fff; --surface: #fff; --raised: #f1f5f9; --border: #cbd5e1; --text: #0f172a; --muted: #475569; --primary: #2563eb; }
+  .no-print { display: none !important; } main { padding: 0 !important; } .print-plain { border: 0 !important; padding: 0 !important; }
+}

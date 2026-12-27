@@ -1,0 +1,13 @@
+{
+ "8080": {
+  "Friday-Afternoon-DDos": 28,
+  "Friday-Afternoon-PortScan": 98
+ },
+ "cổng khác": {
+  "Wednesday": 2,
+  "Thursday-Morning-WebAttacks": 1,
+  "Monday": 2,
+  "Thursday-Afternoon-Infilteration": 2,
+  "Friday-Morning": 1
+ }
+}

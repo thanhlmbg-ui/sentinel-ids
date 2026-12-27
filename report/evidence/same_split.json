@@ -1,0 +1,58 @@
+{
+ "Random Forest/test": {
+  "rows": 504473,
+  "features": 70,
+  "same_rows_as_RF": true,
+  "same_order": true,
+  "rows_not_in_RF": 0
+ },
+ "Decision Tree/test": {
+  "rows": 504473,
+  "features": 70,
+  "same_rows_as_RF": true,
+  "same_order": true,
+  "rows_not_in_RF": 0
+ },
+ "Logistic Regression/test": {
+  "rows": 504473,
+  "features": 70,
+  "same_rows_as_RF": true,
+  "same_order": true,
+  "rows_not_in_RF": 0
+ },
+ "Isolation Forest/test": {
+  "rows": 504473,
+  "features": 70,
+  "same_rows_as_RF": true,
+  "same_order": true,
+  "rows_not_in_RF": 0
+ },
+ "Random Forest/train": {
+  "rows": 2017889,
+  "features": 70,
+  "same_rows_as_RF": true,
+  "same_order": true,
+  "rows_not_in_RF": 0
+ },
+ "Decision Tree/train": {
+  "rows": 2017889,
+  "features": 70,
+  "same_rows_as_RF": true,
+  "same_order": true,
+  "rows_not_in_RF": 0
+ },
+ "Logistic Regression/train": {
+  "rows": 2017889,
+  "features": 70,
+  "same_rows_as_RF": true,
+  "same_order": true,
+  "rows_not_in_RF": 0
+ },
+ "Isolation Forest/train": {
+  "rows": 2017889,
+  "features": 70,
+  "same_rows_as_RF": true,
+  "same_order": true,
+  "rows_not_in_RF": 0
+ }
+}

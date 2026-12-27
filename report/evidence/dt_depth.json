@@ -1,0 +1,480 @@
+{
+ "depth": 60,
+ "leaves": 3891,
+ "nodes": 7781,
+ "curve": [
+  {
+   "depth": 1,
+   "test_f1": 0.0009448867775387166,
+   "test_acc": 0.004081487017144624,
+   "train_f1": 0.0009444175660391028,
+   "train_acc": 0.004082484219895148
+  },
+  {
+   "depth": 2,
+   "test_f1": 0.003691507212718858,
+   "test_acc": 0.007207521512548739,
+   "train_f1": 0.0036921679018499087,
+   "train_acc": 0.007207532227986773
+  },
+  {
+   "depth": 3,
+   "test_f1": 0.13496377944599897,
+   "test_acc": 0.04312222854345029,
+   "train_f1": 0.15704403884485527,
+   "train_acc": 0.043090576339927515
+  },
+  {
+   "depth": 4,
+   "test_f1": 0.30588880517037403,
+   "test_acc": 0.6937675554489536,
+   "train_f1": 0.32926994063525206,
+   "train_acc": 0.6944549477201174
+  },
+  {
+   "depth": 5,
+   "test_f1": 0.45998682272569674,
+   "test_acc": 0.8414384912572129,
+   "train_f1": 0.48618802558767704,
+   "train_acc": 0.841782674864673
+  },
+  {
+   "depth": 6,
+   "test_f1": 0.4822951380647299,
+   "test_acc": 0.888404334820694,
+   "train_f1": 0.5074917359585918,
+   "train_acc": 0.8885082380646309
+  },
+  {
+   "depth": 8,
+   "test_f1": 0.6262995775607827,
+   "test_acc": 0.9648504478931479,
+   "train_f1": 0.6492565531558714,
+   "train_acc": 0.9651829213598964
+  },
+  {
+   "depth": 10,
+   "test_f1": 0.7149515525202997,
+   "test_acc": 0.981307225560139,
+   "train_f1": 0.7404690772592544,
+   "train_acc": 0.9819529220883805
+  },
+  {
+   "depth": 12,
+   "test_f1": 0.8193592511617169,
+   "test_acc": 0.9961643140465397,
+   "train_f1": 0.8552463766294879,
+   "train_acc": 0.9964289413342359
+  },
+  {
+   "depth": 15,
+   "test_f1": 0.8709708947661965,
+   "test_acc": 0.9977521096272745,
+   "train_f1": 0.9219778475016464,
+   "train_acc": 0.9981996036451956
+  },
+  {
+   "depth": 18,
+   "test_f1": 0.8914848869397229,
+   "test_acc": 0.9984102221526227,
+   "train_f1": 0.9527079010726393,
+   "train_acc": 0.9989384946347396
+  },
+  {
+   "depth": 20,
+   "test_f1": 0.9020246585172281,
+   "test_acc": 0.9985450162843205,
+   "train_f1": 0.9676382224745894,
+   "train_acc": 0.9991882606030361
+  },
+  {
+   "depth": 25,
+   "test_f1": 0.9035406311956652,
+   "test_acc": 0.9984696901519011,
+   "train_f1": 0.9766534190603757,
+   "train_acc": 0.9993770717814509
+  },
+  {
+   "depth": 30,
+   "test_f1": 0.9021397422447115,
+   "test_acc": 0.998382470419626,
+   "train_f1": 0.986725984997096,
+   "train_acc": 0.9995237597310853
+  },
+  {
+   "depth": 35,
+   "test_f1": 0.9000071320569717,
+   "test_acc": 0.9983547186866294,
+   "train_f1": 0.9932205580326043,
+   "train_acc": 0.9996040416494664
+  },
+  {
+   "depth": 40,
+   "test_f1": 0.9003218087611501,
+   "test_acc": 0.9983289492202754,
+   "train_f1": 0.9948616111369055,
+   "train_acc": 0.9996426959064646
+  },
+  {
+   "depth": 50,
+   "test_f1": 0.8996724222964809,
+   "test_acc": 0.998269481220997,
+   "train_f1": 0.9977855014839392,
+   "train_acc": 0.9997135620442948
+  },
+  {
+   "depth": 60,
+   "test_f1": 0.899620524982284,
+   "test_acc": 0.9982635344210691,
+   "train_f1": 0.9987092991489895,
+   "train_acc": 0.9997423049533448
+  }
+ ],
+ "top": [
+  {
+   "node": 0,
+   "depth": 0,
+   "path": "",
+   "feature": "Destination Port",
+   "threshold": 80.5,
+   "impurity": 3.906890595557168,
+   "samples": 2017889,
+   "top": [
+    [
+     "BENIGN",
+     0.06666666666744707
+    ],
+    [
+     "DOS GOLDENEYE",
+     0.06666666666664055
+    ],
+    [
+     "FTP-PATATOR",
+     0.06666666666663788
+    ]
+   ]
+  },
+  {
+   "node": 1,
+   "depth": 1,
+   "path": "L",
+   "feature": "Destination Port",
+   "threshold": 79.5,
+   "impurity": 3.4626000073114938,
+   "samples": 1155259,
+   "top": [
+    [
+     "DOS GOLDENEYE",
+     0.09467534642197896
+    ],
+    [
+     "FTP-PATATOR",
+     0.09467534642197517
+    ],
+    [
+     "DOS SLOWHTTPTEST",
+     0.09467534642196893
+    ]
+   ]
+  },
+  {
+   "node": 2,
+   "depth": 2,
+   "path": "LL",
+   "feature": "Destination Port",
+   "threshold": 21.5,
+   "impurity": 1.5709689103322406,
+   "samples": 721409,
+   "top": [
+    [
+     "FTP-PATATOR",
+     0.40742643810005447
+    ],
+    [
+     "SSH-PATATOR",
+     0.4074264381000139
+    ],
+    [
+     "BENIGN",
+     0.17293919102526104
+    ]
+   ]
+  },
+  {
+   "node": 3,
+   "depth": 3,
+   "path": "LLL",
+   "feature": "Fwd Packet Length Max",
+   "threshold": 12.0,
+   "impurity": 0.12412093173685612,
+   "samples": 10075,
+   "top": [
+    [
+     "FTP-PATATOR",
+     0.9847090403640453
+    ],
+    [
+     "PORTSCAN",
+     0.012712918310665509
+    ],
+    [
+     "BENIGN",
+     0.002578041325289205
+    ]
+   ]
+  },
+  {
+   "node": 90,
+   "depth": 3,
+   "path": "LLR",
+   "feature": "Bwd Packet Length Min",
+   "threshold": 1.0,
+   "impurity": 0.9596432760183546,
+   "samples": 711334,
+   "top": [
+    [
+     "SSH-PATATOR",
+     0.6949741691625635
+    ],
+    [
+     "BENIGN",
+     0.2931742996889619
+    ],
+    [
+     "PORTSCAN",
+     0.011851531148474644
+    ]
+   ]
+  },
+  {
+   "node": 207,
+   "depth": 2,
+   "path": "LR",
+   "feature": "Init_Win_bytes_backward",
+   "threshold": 239.5,
+   "impurity": 3.0651672713331055,
+   "samples": 433850,
+   "top": [
+    [
+     "DOS GOLDENEYE",
+     0.12333526627082217
+    ],
+    [
+     "DOS SLOWHTTPTEST",
+     0.1233352662708091
+    ],
+    [
+     "WEB ATTACK � XSS",
+     0.12333526627080667
+    ]
+   ]
+  },
+  {
+   "node": 208,
+   "depth": 3,
+   "path": "LRL",
+   "feature": "min_seg_size_forward",
+   "threshold": 30.0,
+   "impurity": 2.738619687587507,
+   "samples": 338573,
+   "top": [
+    [
+     "DOS GOLDENEYE",
+     0.1644917145090703
+    ],
+    [
+     "WEB ATTACK � SQL INJECTION",
+     0.1644917145090485
+    ],
+    [
+     "DDOS",
+     0.1644868960273442
+    ]
+   ]
+  },
+  {
+   "node": 1697,
+   "depth": 3,
+   "path": "LRR",
+   "feature": "Flow Bytes/s",
+   "threshold": 0.025171849876642227,
+   "impurity": 1.4298956596570345,
+   "samples": 95277,
+   "top": [
+    [
+     "WEB ATTACK � XSS",
+     0.4787743450962648
+    ],
+    [
+     "WEB ATTACK � BRUTE FORCE",
+     0.4476693339065677
+    ],
+    [
+     "DOS SLOWHTTPTEST",
+     0.02840706916266475
+    ]
+   ]
+  },
+  {
+   "node": 2802,
+   "depth": 1,
+   "path": "R",
+   "feature": "Flow Duration",
+   "threshold": 4042483.5,
+   "impurity": 2.2759744948679272,
+   "samples": 862630,
+   "top": [
+    [
+     "HEARTBLEED",
+     0.2253476356826969
+    ],
+    [
+     "INFILTRATION",
+     0.2253476356826968
+    ],
+    [
+     "BOT",
+     0.22534763568269126
+    ]
+   ]
+  },
+  {
+   "node": 2803,
+   "depth": 2,
+   "path": "RL",
+   "feature": "Init_Win_bytes_backward",
+   "threshold": 1.0,
+   "impurity": 1.5391279444362496,
+   "samples": 621485,
+   "top": [
+    [
+     "BOT",
+     0.42972692000111845
+    ],
+    [
+     "PORTSCAN",
+     0.4143411965288596
+    ],
+    [
+     "BENIGN",
+     0.1410905147626393
+    ]
+   ]
+  },
+  {
+   "node": 2804,
+   "depth": 3,
+   "path": "RLL",
+   "feature": "Flow IAT Std",
+   "threshold": 0.25,
+   "impurity": 0.9341615607684621,
+   "samples": 143497,
+   "top": [
+    [
+     "PORTSCAN",
+     0.7622449638946974
+    ],
+    [
+     "BOT",
+     0.20297280427575756
+    ],
+    [
+     "BENIGN",
+     0.03477447309492232
+    ]
+   ]
+  },
+  {
+   "node": 7463,
+   "depth": 3,
+   "path": "RLR",
+   "feature": "Bwd Packet Length Mean",
+   "threshold": 5.625,
+   "impurity": 1.0593637950619115,
+   "samples": 477988,
+   "top": [
+    [
+     "BOT",
+     0.6975353308390765
+    ],
+    [
+     "BENIGN",
+     0.266655292602894
+    ],
+    [
+     "INFILTRATION",
+     0.032360634018553144
+    ]
+   ]
+  },
+  {
+   "node": 7728,
+   "depth": 2,
+   "path": "RR",
+   "feature": "Bwd Packet Length Mean",
+   "threshold": 3709.13623046875,
+   "impurity": 1.3111049161040362,
+   "samples": 241145,
+   "top": [
+    [
+     "HEARTBLEED",
+     0.47314690039289525
+    ],
+    [
+     "INFILTRATION",
+     0.4568314900345193
+    ],
+    [
+     "BENIGN",
+     0.06795431786299158
+    ]
+   ]
+  },
+  {
+   "node": 7729,
+   "depth": 3,
+   "path": "RRL",
+   "feature": "Destination Port",
+   "threshold": 443.5,
+   "impurity": 0.5944475616015324,
+   "samples": 241136,
+   "top": [
+    [
+     "INFILTRATION",
+     0.8670946234827066
+    ],
+    [
+     "BENIGN",
+     0.12898152808376342
+    ],
+    [
+     "PORTSCAN",
+     0.0027564226874871645
+    ]
+   ]
+  },
+  {
+   "node": 7780,
+   "depth": 3,
+   "path": "RRR",
+   "feature": null,
+   "threshold": -2.0,
+   "impurity": -3.203426503814918e-16,
+   "samples": 9,
+   "top": [
+    [
+     "HEARTBLEED",
+     1.0
+    ],
+    [
+     "BENIGN",
+     0.0
+    ],
+    [
+     "DDOS",
+     0.0
+    ]
+   ]
+  }
+ ]
+}

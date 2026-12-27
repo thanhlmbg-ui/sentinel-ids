@@ -1,0 +1,95 @@
+{
+ "PORTSCAN": {
+  "missed": 198,
+  "rf_right": 195,
+  "leaves": 164,
+  "missed_in_single_sample_leaf": 186,
+  "missed_in_small_leaf": 192,
+  "small_leaves": 159,
+  "train_in_small": {
+   "BENIGN": 164
+  },
+  "benign_origin": {
+   "Thursday-Afternoon-Infilteration": 164
+  },
+  "benign_twin_of_attack": 85
+ },
+ "BOT": {
+  "missed": 62,
+  "rf_right": 48,
+  "leaves": 42,
+  "missed_in_single_sample_leaf": 9,
+  "missed_in_small_leaf": 35,
+  "small_leaves": 26,
+  "train_in_small": {
+   "BENIGN": 67
+  },
+  "benign_origin": {
+   "Friday-Afternoon-PortScan": 35,
+   "Friday-Afternoon-DDos": 17,
+   "Thursday-Afternoon-Infilteration": 5,
+   "Monday": 5,
+   "Thursday-Morning-WebAttacks": 4,
+   "Wednesday": 1
+  },
+  "benign_twin_of_attack": 0
+ },
+ "DOS HULK": {
+  "missed": 41,
+  "rf_right": 27,
+  "leaves": 36,
+  "missed_in_single_sample_leaf": 33,
+  "missed_in_small_leaf": 38,
+  "small_leaves": 34,
+  "train_in_small": {
+   "BENIGN": 38
+  },
+  "benign_origin": {
+   "Friday-Afternoon-DDos+Friday-Afternoon-PortScan+Monday+Thursday-Afternoon-Infilteration+Tuesday+Wednesday": 4,
+   "Friday-Afternoon-DDos+Friday-Afternoon-PortScan+Monday+Thursday-Afternoon-Infilteration+Thursday-Morning-WebAttacks+Tuesday+Wednesday": 4,
+   "Friday-Afternoon-DDos+Friday-Afternoon-PortScan+Monday+Thursday-Morning-WebAttacks+Tuesday+Wednesday": 3,
+   "Friday-Afternoon-DDos+Friday-Morning+Monday+Thursday-Afternoon-Infilteration+Thursday-Morning-WebAttacks+Tuesday+Wednesday": 3,
+   "Friday-Afternoon-DDos+Monday+Thursday-Afternoon-Infilteration+Tuesday+Wednesday": 2,
+   "Friday-Afternoon-DDos+Friday-Afternoon-PortScan+Friday-Morning+Monday+Thursday-Afternoon-Infilteration+Thursday-Morning-WebAttacks+Tuesday+Wednesday": 1,
+   "Friday-Morning+Monday+Thursday-Afternoon-Infilteration+Thursday-Morning-WebAttacks+Tuesday": 1,
+   "Friday-Morning+Thursday-Afternoon-Infilteration+Thursday-Morning-WebAttacks+Tuesday+Wednesday": 1,
+   "Friday-Morning+Monday+Thursday-Afternoon-Infilteration+Tuesday+Wednesday": 1,
+   "Friday-Afternoon-DDos+Friday-Afternoon-PortScan+Thursday-Afternoon-Infilteration+Thursday-Morning-WebAttacks+Tuesday+Wednesday": 1,
+   "Friday-Afternoon-DDos+Friday-Afternoon-PortScan+Friday-Morning+Monday+Thursday-Afternoon-Infilteration+Thursday-Morning-WebAttacks+Tuesday": 1,
+   "Tuesday+Wednesday": 1,
+   "Friday-Morning+Monday+Thursday-Afternoon-Infilteration+Thursday-Morning-WebAttacks+Tuesday+Wednesday": 1,
+   "Friday-Afternoon-DDos+Monday+Thursday-Afternoon-Infilteration+Thursday-Morning-WebAttacks+Tuesday+Wednesday": 1,
+   "Friday-Afternoon-DDos+Friday-Afternoon-PortScan+Friday-Morning+Monday+Tuesday+Wednesday": 1,
+   "Thursday-Afternoon-Infilteration+Tuesday+Wednesday": 1,
+   "Friday-Morning+Tuesday+Wednesday": 1,
+   "Friday-Afternoon-DDos+Friday-Afternoon-PortScan+Monday+Thursday-Morning-WebAttacks+Tuesday": 1,
+   "Friday-Morning+Thursday-Morning-WebAttacks+Tuesday+Wednesday": 1,
+   "Tuesday": 1,
+   "Friday-Afternoon-DDos+Friday-Afternoon-PortScan+Friday-Morning+Monday+Thursday-Morning-WebAttacks+Tuesday+Wednesday": 1,
+   "Friday-Afternoon-PortScan+Monday+Thursday-Afternoon-Infilteration+Tuesday+Wednesday": 1,
+   "Friday-Afternoon-DDos+Friday-Afternoon-PortScan+Thursday-Morning-WebAttacks+Tuesday+Wednesday": 1,
+   "Monday+Thursday-Afternoon-Infilteration+Tuesday": 1,
+   "Friday-Afternoon-DDos+Friday-Afternoon-PortScan+Friday-Morning+Monday+Thursday-Afternoon-Infilteration+Tuesday+Wednesday": 1,
+   "Friday-Afternoon-DDos+Friday-Afternoon-PortScan+Monday+Tuesday+Wednesday": 1,
+   "Friday-Afternoon-PortScan+Friday-Morning+Monday+Thursday-Afternoon-Infilteration+Thursday-Morning-WebAttacks+Tuesday+Wednesday": 1
+  },
+  "benign_twin_of_attack": 32
+ },
+ "single_sample_leaves": {
+  "BENIGN": 689,
+  "PORTSCAN": 380,
+  "WEB ATTACK – BRUTE FORCE": 107,
+  "WEB ATTACK – XSS": 76,
+  "DOS HULK": 72,
+  "BOT": 26,
+  "DOS SLOWHTTPTEST": 20,
+  "DOS GOLDENEYE": 15,
+  "DDOS": 12,
+  "DOS SLOWLORIS": 10,
+  "WEB ATTACK – SQL INJECTION": 3,
+  "FTP-PATATOR": 1,
+  "SSH-PATATOR": 1,
+  "INFILTRATION": 1
+ },
+ "leaves": 3891
+}

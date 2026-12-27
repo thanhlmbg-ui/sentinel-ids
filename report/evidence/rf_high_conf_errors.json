@@ -1,0 +1,41 @@
+{
+ "errors": 723,
+ "ge_098": 179,
+ "ge_09": 223,
+ "pairs_ge_098": {
+  "BENIGN -> PORTSCAN": 169,
+  "BENIGN -> DOS SLOWHTTPTEST": 7,
+  "PORTSCAN -> DOS HULK": 2,
+  "DOS GOLDENEYE -> DOS SLOWHTTPTEST": 1
+ },
+ "median_by_pair": {
+  "BENIGN -> BOT": [
+   134,
+   0.6988
+  ],
+  "BENIGN -> DOS HULK": [
+   132,
+   0.6886
+  ],
+  "BENIGN -> PORTSCAN": [
+   178,
+   0.9999
+  ],
+  "BOT -> BENIGN": [
+   22,
+   0.6368
+  ],
+  "DOS HULK -> BENIGN": [
+   21,
+   0.5915
+  ],
+  "WEB ATTACK – BRUTE FORCE -> WEB ATTACK – XSS": [
+   84,
+   0.5946
+  ],
+  "WEB ATTACK – XSS -> WEB ATTACK – BRUTE FORCE": [
+   60,
+   0.622
+  ]
+ }
+}

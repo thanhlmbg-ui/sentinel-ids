@@ -1,0 +1,2 @@
+Model,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,F1_Weighted,Balanced_Accuracy,Tuning_Time_Seconds,Training_Time_Seconds,Prediction_Time_Seconds,Best_C,Best_CV_Macro_F1,Max_Iter,Convergence_Warnings
+Logistic Regression,0.48502694891500636,0.2240520992459573,0.8199000340973671,0.24077004979335673,0.5906288596220567,0.8199000340973671,35.95191931724548,307.60298776626587,0.4806842803955078,0.1,0.20295612997358042,100,0

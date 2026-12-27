@@ -1,0 +1,36 @@
+{
+ "model": "Isolation Forest",
+ "sklearn": "1.9.1",
+ "load_s": 2.41,
+ "load_warnings": [],
+ "type": "Pipeline",
+ "steps": [
+  [
+   "imputer",
+   "SimpleImputer"
+  ],
+  [
+   "detector",
+   "IsolationForest"
+  ]
+ ],
+ "n_features_in_": 70,
+ "has_feature_names": true,
+ "classes_": [],
+ "methods": {
+  "predict": true,
+  "predict_proba": false,
+  "decision_function": true,
+  "score_samples": true
+ },
+ "imputer_nan_medians": 0,
+ "feature_order_equal": true,
+ "predict_s": 64.45,
+ "rows": 504473,
+ "accuracy": 0.899798403482446,
+ "saved_cm_shape": [
+  2,
+  2
+ ],
+ "confusion_matrix_identical": true
+}

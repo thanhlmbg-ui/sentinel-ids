@@ -1,0 +1,11 @@
+Metric,Value
+Number of Test Samples,504473.0
+Accuracy,0.9982635344210691
+Precision Macro,0.9146588436545822
+Recall Macro,0.8974766707385681
+F1-score Macro,0.899620524982284
+F1-score Weighted,0.9982708049402239
+Balanced Accuracy,0.8974766707385681
+Prediction Time (Seconds),0.5726368427276611
+Prediction Time per Sample (Seconds),1.135118911671509e-06
+Prediction Throughput (Samples/Second),880964.971790893

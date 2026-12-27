@@ -1,0 +1,74 @@
+{
+ "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+  "benign": 97718,
+  "benign_same_as_portscan": 0,
+  "benign_same_as_hulk": 503,
+  "p8080_benign": 510,
+  "p8080_bot": 0,
+  "p8080_33_benign": 189,
+  "p8080_33_bot": 0
+ },
+ "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+  "benign": 127537,
+  "benign_same_as_portscan": 0,
+  "benign_same_as_hulk": 329,
+  "p8080_benign": 618,
+  "p8080_bot": 0,
+  "p8080_33_benign": 615,
+  "p8080_33_bot": 0
+ },
+ "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+  "benign": 189067,
+  "benign_same_as_portscan": 0,
+  "benign_same_as_hulk": 162,
+  "p8080_benign": 0,
+  "p8080_bot": 1261,
+  "p8080_33_benign": 0,
+  "p8080_33_bot": 490
+ },
+ "Monday-WorkingHours.pcap_ISCX.csv": {
+  "benign": 529918,
+  "benign_same_as_portscan": 0,
+  "benign_same_as_hulk": 569,
+  "p8080_benign": 84,
+  "p8080_bot": 0,
+  "p8080_33_benign": 0,
+  "p8080_33_bot": 0
+ },
+ "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+  "benign": 288566,
+  "benign_same_as_portscan": 565,
+  "benign_same_as_hulk": 357,
+  "p8080_benign": 83,
+  "p8080_bot": 0,
+  "p8080_33_benign": 0,
+  "p8080_33_bot": 0
+ },
+ "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+  "benign": 168186,
+  "benign_same_as_portscan": 0,
+  "benign_same_as_hulk": 231,
+  "p8080_benign": 10,
+  "p8080_bot": 0,
+  "p8080_33_benign": 0,
+  "p8080_33_bot": 0
+ },
+ "Tuesday-WorkingHours.pcap_ISCX.csv": {
+  "benign": 432074,
+  "benign_same_as_portscan": 0,
+  "benign_same_as_hulk": 4862,
+  "p8080_benign": 24,
+  "p8080_bot": 0,
+  "p8080_33_benign": 0,
+  "p8080_33_bot": 0
+ },
+ "Wednesday-workingHours.pcap_ISCX.csv": {
+  "benign": 440031,
+  "benign_same_as_portscan": 0,
+  "benign_same_as_hulk": 539,
+  "p8080_benign": 27,
+  "p8080_bot": 0,
+  "p8080_33_benign": 0,
+  "p8080_33_bot": 0
+ }
+}

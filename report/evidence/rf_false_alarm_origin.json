@@ -1,0 +1,203 @@
+{
+ "PORTSCAN": {
+  "n": 178,
+  "files": {
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+    "any": 104,
+    "as_benign": 0,
+    "as_attack": 104
+   },
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+    "any": 178,
+    "as_benign": 178,
+    "as_attack": 0
+   }
+  },
+  "benign_origin": {
+   "Thursday-Infilteration": 178
+  },
+  "ports": {
+   "443": 5,
+   "135": 2,
+   "8888": 2,
+   "34573": 1,
+   "1248": 1,
+   "8290": 1
+  },
+  "also_labelled_attack": 104
+ },
+ "BOT": {
+  "n": 134,
+  "files": {
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+    "any": 28,
+    "as_benign": 28,
+    "as_attack": 0
+   },
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+    "any": 98,
+    "as_benign": 98,
+    "as_attack": 0
+   },
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+    "any": 1,
+    "as_benign": 1,
+    "as_attack": 0
+   },
+   "Monday-WorkingHours.pcap_ISCX.csv": {
+    "any": 2,
+    "as_benign": 2,
+    "as_attack": 0
+   },
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+    "any": 2,
+    "as_benign": 2,
+    "as_attack": 0
+   },
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+    "any": 1,
+    "as_benign": 1,
+    "as_attack": 0
+   },
+   "Wednesday-workingHours.pcap_ISCX.csv": {
+    "any": 2,
+    "as_benign": 2,
+    "as_attack": 0
+   }
+  },
+  "benign_origin": {
+   "Friday-PortScan": 98,
+   "Friday-DDos": 28,
+   "Wednesday": 2,
+   "Monday": 2,
+   "Thursday-Infilteration": 2,
+   "Thursday-WebAttacks": 1,
+   "Friday-Morning": 1
+  },
+  "ports": {
+   "8080": 126,
+   "34112": 1,
+   "51854": 1,
+   "48728": 1,
+   "52710": 1,
+   "2942": 1
+  },
+  "also_labelled_attack": 0
+ },
+ "DOS HULK": {
+  "n": 132,
+  "files": {
+   "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+    "any": 77,
+    "as_benign": 77,
+    "as_attack": 0
+   },
+   "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+    "any": 72,
+    "as_benign": 72,
+    "as_attack": 0
+   },
+   "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+    "any": 45,
+    "as_benign": 45,
+    "as_attack": 0
+   },
+   "Monday-WorkingHours.pcap_ISCX.csv": {
+    "any": 90,
+    "as_benign": 90,
+    "as_attack": 0
+   },
+   "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+    "any": 88,
+    "as_benign": 88,
+    "as_attack": 0
+   },
+   "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+    "any": 68,
+    "as_benign": 67,
+    "as_attack": 3
+   },
+   "Tuesday-WorkingHours.pcap_ISCX.csv": {
+    "any": 118,
+    "as_benign": 118,
+    "as_attack": 0
+   },
+   "Wednesday-workingHours.pcap_ISCX.csv": {
+    "any": 122,
+    "as_benign": 103,
+    "as_attack": 113
+   }
+  },
+  "benign_origin": {
+   "Friday-DDos+Friday-PortScan+Monday+Thursday-Infilteration+Thursday-WebAttacks+Tuesday+Wednesday": 9,
+   "Friday-PortScan+Monday+Thursday-Infilteration+Thursday-WebAttacks+Tuesday+Wednesday": 6,
+   "Friday-DDos+Monday+Thursday-Infilteration+Thursday-WebAttacks+Tuesday+Wednesday": 6,
+   "Friday-DDos+Friday-PortScan+Monday+Thursday-Infilteration+Tuesday+Wednesday": 6,
+   "Friday-DDos+Friday-Morning+Friday-PortScan+Monday+Thursday-Infilteration+Tuesday+Wednesday": 6,
+   "Friday-DDos+Monday+Thursday-Infilteration+Tuesday+Wednesday": 5,
+   "Friday-DDos+Friday-PortScan+Monday+Thursday-WebAttacks+Tuesday+Wednesday": 5,
+   "Friday-DDos+Friday-Morning+Friday-PortScan+Monday+Thursday-Infilteration+Thursday-WebAttacks+Tuesday+Wednesday": 5,
+   "Tuesday+Wednesday": 4,
+   "Friday-Morning+Monday+Thursday-Infilteration+Tuesday+Wednesday": 4,
+   "Friday-Morning+Friday-PortScan+Monday+Thursday-Infilteration+Thursday-WebAttacks+Tuesday+Wednesday": 4,
+   "Friday-DDos+Friday-PortScan+Thursday-Infilteration+Thursday-WebAttacks+Tuesday+Wednesday": 4,
+   "Friday-Morning+Monday+Thursday-Infilteration+Thursday-WebAttacks+Tuesday+Wednesday": 3,
+   "Friday-DDos+Friday-PortScan+Monday+Tuesday": 3,
+   "Friday-DDos+Friday-Morning+Monday+Thursday-Infilteration+Thursday-WebAttacks+Tuesday+Wednesday": 3,
+   "Friday-DDos+Friday-Morning+Friday-PortScan+Monday+Thursday-Infilteration+Thursday-WebAttacks+Tuesday": 2,
+   "Thursday-Infilteration+Tuesday+Wednesday": 2,
+   "Monday+Thursday-Infilteration+Thursday-WebAttacks+Tuesday+Wednesday": 2,
+   "Friday-DDos+Thursday-Infilteration+Thursday-WebAttacks+Tuesday+Wednesday": 2,
+   "Friday-DDos+Friday-PortScan+Thursday-Infilteration+Tuesday+Wednesday": 2,
+   "Thursday-Infilteration+Wednesday": 2,
+   "Friday-Morning+Tuesday": 2,
+   "Friday-Morning+Friday-PortScan+Monday+Thursday-Infilteration+Tuesday+Wednesday": 2,
+   "Monday": 2,
+   "Friday-DDos+Friday-Morning+Monday+Thursday-WebAttacks+Tuesday+Wednesday": 1,
+   "Monday+Thursday-Infilteration+Tuesday+Wednesday": 1,
+   "Friday-DDos+Friday-Morning+Friday-PortScan+Thursday-Infilteration+Tuesday+Wednesday": 1,
+   "Friday-DDos+Friday-Morning+Monday+Thursday-Infilteration+Thursday-WebAttacks+Tuesday": 1,
+   "Friday-PortScan+Tuesday+Wednesday": 1,
+   "Monday+Tuesday": 1,
+   "Friday-PortScan+Thursday-Infilteration+Tuesday": 1,
+   "Friday-PortScan+Monday+Tuesday+Wednesday": 1,
+   "Friday-DDos+Thursday-WebAttacks+Tuesday": 1,
+   "Friday-PortScan+Monday+Thursday-Infilteration+Tuesday+Wednesday": 1,
+   "Friday-Morning+Wednesday": 1,
+   "Friday-PortScan+Monday+Thursday-WebAttacks+Tuesday": 1,
+   "Friday-Morning+Thursday-Infilteration+Thursday-WebAttacks+Tuesday+Wednesday": 1,
+   "Friday-Morning": 1,
+   "Friday-PortScan+Thursday-WebAttacks+Wednesday": 1,
+   "Friday-DDos+Friday-Morning+Friday-PortScan+Tuesday+Wednesday": 1,
+   "Friday-DDos+Tuesday": 1,
+   "Friday-DDos+Friday-Morning+Monday+Thursday-Infilteration+Tuesday+Wednesday": 1,
+   "Friday-DDos+Monday+Thursday-WebAttacks+Tuesday+Wednesday": 1,
+   "Friday-DDos+Friday-Morning+Thursday-Infilteration+Thursday-WebAttacks+Tuesday+Wednesday": 1,
+   "Friday-Morning+Thursday-Infilteration+Wednesday": 1,
+   "Wednesday": 1,
+   "Thursday-WebAttacks": 1,
+   "Friday-DDos+Friday-Morning+Friday-PortScan+Monday+Thursday-WebAttacks+Tuesday+Wednesday": 1,
+   "Friday-DDos+Wednesday": 1,
+   "Friday-PortScan+Tuesday": 1,
+   "Friday-DDos+Thursday-Infilteration+Tuesday": 1,
+   "Friday-DDos+Friday-PortScan+Thursday-WebAttacks+Tuesday": 1,
+   "Friday-Morning+Friday-PortScan": 1,
+   "Friday-Morning+Thursday-Infilteration+Tuesday": 1,
+   "Friday-DDos+Friday-Morning+Friday-PortScan+Monday+Thursday-WebAttacks+Tuesday": 1,
+   "Friday-PortScan+Monday+Thursday-WebAttacks+Tuesday+Wednesday": 1,
+   "Friday-DDos+Tuesday+Wednesday": 1,
+   "Friday-DDos+Friday-PortScan+Monday+Thursday-Infilteration+Thursday-WebAttacks+Tuesday": 1,
+   "Friday-DDos+Monday+Tuesday": 1,
+   "Friday-DDos+Friday-PortScan+Monday+Thursday-Infilteration+Tuesday": 1,
+   "Friday-DDos+Friday-PortScan+Monday+Tuesday+Wednesday": 1,
+   "Thursday-WebAttacks+Wednesday": 1,
+   "Tuesday": 1,
+   "Friday-PortScan": 1,
+   "Monday+Thursday-WebAttacks+Tuesday": 1
+  },
+  "ports": {
+   "80": 132
+  },
+  "also_labelled_attack": 113
+ }
+}

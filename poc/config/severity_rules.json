@@ -1,0 +1,13 @@
+{
+ "version": 1,
+ "note": "Quy tắc nghiệp vụ ĐỀ XUẤT, cần người dùng duyệt. Không phải đầu ra của mô hình và không phụ thuộc confidence.",
+ "levels": ["Critical", "High", "Medium", "Low"],
+ "by_label": {
+  "HEARTBLEED": "Critical", "INFILTRATION": "Critical", "WEB ATTACK - SQL INJECTION": "Critical",
+  "DDOS": "High", "BOT": "High", "DOS HULK": "High", "DOS GOLDENEYE": "High", "DOS SLOWHTTPTEST": "High", "DOS SLOWLORIS": "High",
+  "FTP-PATATOR": "Medium", "SSH-PATATOR": "Medium", "WEB ATTACK - BRUTE FORCE": "Medium", "WEB ATTACK - XSS": "Medium",
+  "PORTSCAN": "Low"
+ },
+ "anomaly_only": "Low",
+ "default": "Medium"
+}

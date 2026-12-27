@@ -1,0 +1,151 @@
+{
+ "checks": {
+  "Fwd Header Length.1 == Fwd Header Length": {
+   "match": 2830743,
+   "total": 2830743,
+   "ratio": 1.0
+  },
+  "Total Fwd Packets >= 1": {
+   "match": 2830743,
+   "total": 2830743,
+   "ratio": 1.0
+  },
+  "Total packets >= 2": {
+   "match": 2830743,
+   "total": 2830743,
+   "ratio": 1.0
+  },
+  "Flow Duration <= 120000000 us": {
+   "match": 2830743,
+   "total": 2830743,
+   "ratio": 1.0
+  },
+  "Subflow Fwd Packets == Total Fwd Packets": {
+   "match": 2830743,
+   "total": 2830743,
+   "ratio": 1.0
+  },
+  "Subflow Fwd Bytes == Total Length of Fwd Packets": {
+   "match": 2830742,
+   "total": 2830743,
+   "ratio": 1.0
+  },
+  "Subflow Bwd Packets == Total Backward Packets": {
+   "match": 2830743,
+   "total": 2830743,
+   "ratio": 1.0
+  },
+  "Subflow Bwd Bytes == Total Length of Bwd Packets": {
+   "match": 2830597,
+   "total": 2830743,
+   "ratio": 0.999948
+  },
+  "Flow Packets/s == n/(dur/1e6)": {
+   "match": 2827761,
+   "total": 2827761,
+   "ratio": 1.0
+  },
+  "Fwd Packets/s == fwd/(dur/1e6)": {
+   "match": 2827761,
+   "total": 2827761,
+   "ratio": 1.0
+  },
+  "Bwd Packets/s == bwd/(dur/1e6)": {
+   "match": 2827761,
+   "total": 2827761,
+   "ratio": 1.0
+  },
+  "Flow Bytes/s == bytes/(dur/1e6)": {
+   "match": 2804417,
+   "total": 2827761,
+   "ratio": 0.991745
+  },
+  "Down/Up Ratio == floor(bwd/fwd)": {
+   "match": 2830743,
+   "total": 2830743,
+   "ratio": 1.0
+  },
+  "Average Packet Size == PktLenMean*(n+1)/n": {
+   "match": 2830743,
+   "total": 2830743,
+   "ratio": 1.0
+  },
+  "Avg Fwd Segment Size == Fwd Packet Length Mean": {
+   "match": 2830742,
+   "total": 2830743,
+   "ratio": 1.0
+  },
+  "Avg Bwd Segment Size == Bwd Packet Length Mean": {
+   "match": 2830681,
+   "total": 2830743,
+   "ratio": 0.999978
+  },
+  "Fwd PSH Flags == 'SYN Flag Count' column": {
+   "match": 2830743,
+   "total": 2830743,
+   "ratio": 1.0
+  },
+  "Fwd URG Flags == 'CWE Flag Count' column": {
+   "match": 2830743,
+   "total": 2830743,
+   "ratio": 1.0
+  },
+  "all flag counts in {0,1}": {
+   "match": 2830743,
+   "total": 2830743,
+   "ratio": 1.0
+  },
+  "Fwd Packet Length Mean == TotFwdBytes/n": {
+   "match": 2830742,
+   "total": 2830743,
+   "ratio": 1.0
+  },
+  "Flow IAT Mean == dur/(n-1)": {
+   "match": 2791789,
+   "total": 2830743,
+   "ratio": 0.986239
+  },
+  "Fwd IAT Mean == Fwd IAT Total/(fwd-1)": {
+   "match": 1790001,
+   "total": 2129535,
+   "ratio": 0.84056
+  },
+  "Bwd IAT Mean == Bwd IAT Total/(bwd-1)": {
+   "match": 1347344,
+   "total": 1583293,
+   "ratio": 0.850976
+  },
+  "Idle Min > 5000000 us khi co idle": {
+   "match": 567283,
+   "total": 567283,
+   "ratio": 1.0
+  },
+  "Active Max=0 khi Idle Max=0": {
+   "match": 2263460,
+   "total": 2263460,
+   "ratio": 1.0
+  }
+ },
+ "port53_min_seg_size_forward": {
+  "20": 459394,
+  "32": 443123,
+  "40": 46610,
+  "44": 7718,
+  "28": 302,
+  "24": 388,
+  "52": 64,
+  "48": 66,
+  "60": 78,
+  "6": 9,
+  "56": 132,
+  "0": 50,
+  "8": 4,
+  "93": 4,
+  "78": 4,
+  "36": 16,
+  "14": 6,
+  "-536870660": 3
+ },
+ "port0_rows": 1696,
+ "port0_rows_header0": 1696
+}

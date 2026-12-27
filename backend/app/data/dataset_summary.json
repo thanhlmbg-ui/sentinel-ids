@@ -1,0 +1,126 @@
+{
+ "name": "CIC-IDS2017",
+ "raw_columns": 79,
+ "features": 70,
+ "rows_before": 2830743,
+ "rows_after": 2522362,
+ "files": [
+  {
+   "name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+   "rows": 225745,
+   "size_bytes": 77123859
+  },
+  {
+   "name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+   "rows": 286467,
+   "size_bytes": 76906168
+  },
+  {
+   "name": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+   "rows": 191033,
+   "size_bytes": 58316725
+  },
+  {
+   "name": "Monday-WorkingHours.pcap_ISCX.csv",
+   "rows": 529918,
+   "size_bytes": 176927918
+  },
+  {
+   "name": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+   "rows": 288602,
+   "size_bytes": 83102436
+  },
+  {
+   "name": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+   "rows": 170366,
+   "size_bytes": 52023263
+  },
+  {
+   "name": "Tuesday-WorkingHours.pcap_ISCX.csv",
+   "rows": 445909,
+   "size_bytes": 135078995
+  },
+  {
+   "name": "Wednesday-workingHours.pcap_ISCX.csv",
+   "rows": 692703,
+   "size_bytes": 225166395
+  }
+ ],
+ "labels": [
+  {
+   "label": "BENIGN",
+   "before": 2273097,
+   "after": 2096484
+  },
+  {
+   "label": "DOS HULK",
+   "before": 231073,
+   "after": 172849
+  },
+  {
+   "label": "DDOS",
+   "before": 128027,
+   "after": 128016
+  },
+  {
+   "label": "PORTSCAN",
+   "before": 158930,
+   "after": 90819
+  },
+  {
+   "label": "DOS GOLDENEYE",
+   "before": 10293,
+   "after": 10286
+  },
+  {
+   "label": "FTP-PATATOR",
+   "before": 7938,
+   "after": 5933
+  },
+  {
+   "label": "DOS SLOWLORIS",
+   "before": 5796,
+   "after": 5385
+  },
+  {
+   "label": "DOS SLOWHTTPTEST",
+   "before": 5499,
+   "after": 5228
+  },
+  {
+   "label": "SSH-PATATOR",
+   "before": 5897,
+   "after": 3219
+  },
+  {
+   "label": "BOT",
+   "before": 1966,
+   "after": 1953
+  },
+  {
+   "label": "WEB ATTACK - BRUTE FORCE",
+   "before": 1507,
+   "after": 1470
+  },
+  {
+   "label": "WEB ATTACK - XSS",
+   "before": 652,
+   "after": 652
+  },
+  {
+   "label": "INFILTRATION",
+   "before": 36,
+   "after": 36
+  },
+  {
+   "label": "WEB ATTACK - SQL INJECTION",
+   "before": 21,
+   "after": 21
+  },
+  {
+   "label": "HEARTBLEED",
+   "before": 11,
+   "after": 11
+  }
+ ]
+}

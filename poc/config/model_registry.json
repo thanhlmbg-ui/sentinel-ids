@@ -1,0 +1,27 @@
+{
+ "trust": "Người dùng xác nhận tự huấn luyện các file này. Chỉ load đúng file có SHA-256 dưới đây.",
+ "sklearn_version": "1.9.1",
+ "default_model": "Random Forest",
+ "models": {
+  "Random Forest": {
+   "path": "Model/Random Forest/random_forest.joblib",
+   "sha256": "c5309acfccb4415444d32da5114d9e10ddd6f4ca8a923c5edb4ba4ad6968c45a",
+   "type": "classifier"
+  },
+  "Decision Tree": {
+   "path": "Model/Decision Tree/decision_tree.joblib",
+   "sha256": "8fc7d9add927f36411b47067da73b5e1a86ffd9ec23f9a92540d5e88b795a345",
+   "type": "classifier"
+  },
+  "Logistic Regression": {
+   "path": "Model/Logistic Regression/logistic_regression.joblib",
+   "sha256": "268b90e91089b3b9682628cfbf24b02a7d8e0134a5657f268af07a794733df43",
+   "type": "classifier"
+  },
+  "Isolation Forest": {
+   "path": "Model/Isolation Forest/isolation_forest.joblib",
+   "sha256": "66c0a42a7a512aff8bcd3920d018f3c587e6df7207a3207114ea6a154a7d695b",
+   "type": "anomaly"
+  }
+ }
+}

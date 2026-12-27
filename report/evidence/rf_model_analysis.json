@@ -1,0 +1,232 @@
+{
+ "base": {
+  "macro_f1": 0.9038915383087252,
+  "missed": 84,
+  "false_alarm": 460,
+  "errors": 723
+ },
+ "trees": [
+  {
+   "trees": 1,
+   "macro_f1": 0.8154183299363168,
+   "missed": 217,
+   "false_alarm": 1541,
+   "errors": 1959
+  },
+  {
+   "trees": 2,
+   "macro_f1": 0.8281833209611921,
+   "missed": 323,
+   "false_alarm": 430,
+   "errors": 935
+  },
+  {
+   "trees": 3,
+   "macro_f1": 0.8668173954502401,
+   "missed": 127,
+   "false_alarm": 598,
+   "errors": 911
+  },
+  {
+   "trees": 5,
+   "macro_f1": 0.8563623722070968,
+   "missed": 109,
+   "false_alarm": 500,
+   "errors": 803
+  },
+  {
+   "trees": 8,
+   "macro_f1": 0.8765737861290182,
+   "missed": 113,
+   "false_alarm": 460,
+   "errors": 760
+  },
+  {
+   "trees": 10,
+   "macro_f1": 0.8637971292480243,
+   "missed": 105,
+   "false_alarm": 466,
+   "errors": 758
+  },
+  {
+   "trees": 15,
+   "macro_f1": 0.8961094994363481,
+   "missed": 93,
+   "false_alarm": 486,
+   "errors": 767
+  },
+  {
+   "trees": 20,
+   "macro_f1": 0.9095532586671645,
+   "missed": 105,
+   "false_alarm": 471,
+   "errors": 760
+  },
+  {
+   "trees": 30,
+   "macro_f1": 0.9091262320689705,
+   "missed": 86,
+   "false_alarm": 483,
+   "errors": 754
+  },
+  {
+   "trees": 40,
+   "macro_f1": 0.901845745846028,
+   "missed": 83,
+   "false_alarm": 463,
+   "errors": 729
+  },
+  {
+   "trees": 50,
+   "macro_f1": 0.9077123746860221,
+   "missed": 86,
+   "false_alarm": 468,
+   "errors": 740
+  },
+  {
+   "trees": 60,
+   "macro_f1": 0.9038915383087252,
+   "missed": 84,
+   "false_alarm": 460,
+   "errors": 723
+  }
+ ],
+ "permutation": [
+  {
+   "feature": "Destination Port",
+   "gini": 0.06437694012318465,
+   "macro_f1": 0.7482037751129056,
+   "missed": 5662.666666666667,
+   "false_alarm": 2344.6666666666665,
+   "errors": 8192.0,
+   "macro_f1_sd": 0.007438727730669138
+  },
+  {
+   "feature": "Init_Win_bytes_backward",
+   "gini": 0.0525169680874413,
+   "macro_f1": 0.8175170879039193,
+   "missed": 1132.6666666666667,
+   "false_alarm": 394.0,
+   "errors": 1567.3333333333333,
+   "macro_f1_sd": 0.01635048561003942
+  },
+  {
+   "feature": "Total Length of Bwd Packets",
+   "gini": 0.033808485726353595,
+   "macro_f1": 0.8815324749001587,
+   "missed": 95.0,
+   "false_alarm": 446.0,
+   "errors": 721.0,
+   "macro_f1_sd": 0.00036960824764989354
+  },
+  {
+   "feature": "Fwd Packet Length Max",
+   "gini": 0.03257263340319226,
+   "macro_f1": 0.8962041968954434,
+   "missed": 97.0,
+   "false_alarm": 444.0,
+   "errors": 720.3333333333334,
+   "macro_f1_sd": 0.00022458607811793723
+  },
+  {
+   "feature": "Bwd Header Length",
+   "gini": 0.030125905721800936,
+   "macro_f1": 0.8983840791403818,
+   "missed": 107.33333333333333,
+   "false_alarm": 436.6666666666667,
+   "errors": 724.3333333333334,
+   "macro_f1_sd": 0.0066484467141909795
+  },
+  {
+   "feature": "Subflow Bwd Bytes",
+   "gini": 0.027321543264855468,
+   "macro_f1": 0.9035329145988177,
+   "missed": 93.33333333333333,
+   "false_alarm": 450.6666666666667,
+   "errors": 722.6666666666666,
+   "macro_f1_sd": 0.00030372624635005313
+  },
+  {
+   "feature": "min_seg_size_forward",
+   "gini": 0.02544575590222492,
+   "macro_f1": 0.8643285061097069,
+   "missed": 886.0,
+   "false_alarm": 353.0,
+   "errors": 1409.0,
+   "macro_f1_sd": 0.012830166295323134
+  },
+  {
+   "feature": "Bwd Packets/s",
+   "gini": 0.024380534465784573,
+   "macro_f1": 0.9071583021352767,
+   "missed": 119.33333333333333,
+   "false_alarm": 434.0,
+   "errors": 729.3333333333334,
+   "macro_f1_sd": 0.004209045336715343
+  },
+  {
+   "feature": "Bwd Packet Length Mean",
+   "gini": 0.023871962187695533,
+   "macro_f1": 0.8972128299441365,
+   "missed": 94.66666666666667,
+   "false_alarm": 450.6666666666667,
+   "errors": 723.0,
+   "macro_f1_sd": 0.005008043198516221
+  },
+  {
+   "feature": "Avg Bwd Segment Size",
+   "gini": 0.023599420379948718,
+   "macro_f1": 0.904558028850592,
+   "missed": 99.66666666666667,
+   "false_alarm": 441.3333333333333,
+   "errors": 717.3333333333334,
+   "macro_f1_sd": 0.00048494315907447673
+  },
+  {
+   "feature": "Packet Length Mean",
+   "gini": 0.02320829058210485,
+   "macro_f1": 0.9037080285925329,
+   "missed": 101.33333333333333,
+   "false_alarm": 435.3333333333333,
+   "errors": 717.6666666666666,
+   "macro_f1_sd": 0.0004595927385203235
+  },
+  {
+   "feature": "Fwd IAT Total",
+   "gini": 0.02296101761825098,
+   "macro_f1": 0.9018924110648666,
+   "missed": 125.0,
+   "false_alarm": 387.3333333333333,
+   "errors": 684.6666666666666,
+   "macro_f1_sd": 0.004236135267475823
+  },
+  {
+   "feature": "Total Length of Fwd Packets",
+   "gini": 0.02259986851337563,
+   "macro_f1": 0.9044188202628488,
+   "missed": 114.0,
+   "false_alarm": 410.0,
+   "errors": 703.6666666666666,
+   "macro_f1_sd": 0.00013280562999636402
+  },
+  {
+   "feature": "Bwd Packet Length Max",
+   "gini": 0.021954107934150105,
+   "macro_f1": 0.8842365368016333,
+   "missed": 98.0,
+   "false_alarm": 445.0,
+   "errors": 720.3333333333334,
+   "macro_f1_sd": 0.004243017628526943
+  }
+ ],
+ "depth": [
+  35,
+  39.35,
+  40
+ ],
+ "leaves": [
+  1986,
+  2745.5333333333333,
+  3135
+ ]
+}

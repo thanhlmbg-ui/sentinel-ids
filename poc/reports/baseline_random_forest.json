@@ -1,0 +1,53 @@
+{
+ "model": "Random Forest",
+ "sklearn": "1.9.1",
+ "load_s": 1.86,
+ "load_warnings": [],
+ "type": "Pipeline",
+ "steps": [
+  [
+   "imputer",
+   "SimpleImputer"
+  ],
+  [
+   "classifier",
+   "RandomForestClassifier"
+  ]
+ ],
+ "n_features_in_": 70,
+ "has_feature_names": true,
+ "classes_": [
+  "BENIGN",
+  "BOT",
+  "DDOS",
+  "DOS GOLDENEYE",
+  "DOS HULK",
+  "DOS SLOWHTTPTEST",
+  "DOS SLOWLORIS",
+  "FTP-PATATOR",
+  "HEARTBLEED",
+  "INFILTRATION",
+  "PORTSCAN",
+  "SSH-PATATOR",
+  "WEB ATTACK � BRUTE FORCE",
+  "WEB ATTACK � SQL INJECTION",
+  "WEB ATTACK � XSS"
+ ],
+ "methods": {
+  "predict": true,
+  "predict_proba": true,
+  "decision_function": false,
+  "score_samples": false
+ },
+ "imputer_nan_medians": 0,
+ "feature_order_equal": true,
+ "predict_s": 1.44,
+ "rows": 504473,
+ "macro_f1": 0.9038915383087252,
+ "accuracy": 0.9985668212173893,
+ "saved_cm_shape": [
+  15,
+  15
+ ],
+ "confusion_matrix_identical": true
+}

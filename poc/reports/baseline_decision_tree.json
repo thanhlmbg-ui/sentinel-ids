@@ -1,0 +1,53 @@
+{
+ "model": "Decision Tree",
+ "sklearn": "1.9.1",
+ "load_s": 1.24,
+ "load_warnings": [],
+ "type": "Pipeline",
+ "steps": [
+  [
+   "imputer",
+   "SimpleImputer"
+  ],
+  [
+   "classifier",
+   "DecisionTreeClassifier"
+  ]
+ ],
+ "n_features_in_": 70,
+ "has_feature_names": true,
+ "classes_": [
+  "BENIGN",
+  "BOT",
+  "DDOS",
+  "DOS GOLDENEYE",
+  "DOS HULK",
+  "DOS SLOWHTTPTEST",
+  "DOS SLOWLORIS",
+  "FTP-PATATOR",
+  "HEARTBLEED",
+  "INFILTRATION",
+  "PORTSCAN",
+  "SSH-PATATOR",
+  "WEB ATTACK � BRUTE FORCE",
+  "WEB ATTACK � SQL INJECTION",
+  "WEB ATTACK � XSS"
+ ],
+ "methods": {
+  "predict": true,
+  "predict_proba": true,
+  "decision_function": false,
+  "score_samples": false
+ },
+ "imputer_nan_medians": 0,
+ "feature_order_equal": true,
+ "predict_s": 0.59,
+ "rows": 504473,
+ "macro_f1": 0.899620524982284,
+ "accuracy": 0.9982635344210691,
+ "saved_cm_shape": [
+  15,
+  15
+ ],
+ "confusion_matrix_identical": true
+}

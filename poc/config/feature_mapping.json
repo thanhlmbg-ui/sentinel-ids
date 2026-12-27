@@ -1,0 +1,1319 @@
+{
+ "schema_version": 1,
+ "status_definitions": {
+  "SCHEMA_MATCH": "khớp tên, số lượng, thứ tự, kiểu, đơn vị",
+  "SEMANTIC_VERIFIED": "đã kiểm chứng cách tính VÀ giá trị với dữ liệu tham chiếu",
+  "UNVERIFIED": "chưa đủ bằng chứng",
+  "INCOMPATIBLE": "biết là khác"
+ },
+ "profiles": {
+  "cfm_a26aae2": {
+   "description": "poc/extractor: lõi CICFlowMeter a26aae2 + bộ đọc PCAP kiểu jNetPcap 1.3.0",
+   "requires_columns": [
+    "Flow Start Epoch us"
+   ],
+   "prediction_allowed": true
+  },
+  "cicids2017": {
+   "description": "CSV CIC-IDS2017 (MachineLearningCSV hoặc GeneratedLabelledFlows); cột cờ đã lệch sẵn, không hoán vị lần nữa",
+   "requires_columns": [],
+   "prediction_allowed": true
+  },
+  "cicflowmeter_v4": {
+   "description": "CICFlowMeter V4 bản hiện tại. Khớp tên nhưng KHÁC ngữ nghĩa: ranh giới flow, đếm cờ, subflow, init window, header UDP",
+   "requires_columns": [],
+   "prediction_allowed": false
+  }
+ },
+ "metadata_columns": {
+  "Flow ID": [
+   "Flow ID"
+  ],
+  "Source IP": [
+   "Src IP",
+   "Source IP"
+  ],
+  "Destination IP": [
+   "Dst IP",
+   "Destination IP"
+  ],
+  "Source Port": [
+   "Src Port",
+   "Source Port"
+  ],
+  "Protocol": [
+   "Protocol"
+  ],
+  "Timestamp (raw)": [
+   "Timestamp"
+  ],
+  "Flow Start Epoch us": [
+   "Flow Start Epoch us"
+  ],
+  "Ground Truth Label (input)": [
+   "Label"
+  ]
+ },
+ "features": [
+  {
+   "index": 1,
+   "model_feature": "Destination Port",
+   "unit": "port",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Dst Port",
+    "cicids2017": "Destination Port",
+    "cicflowmeter_v4": "Dst Port"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 2,
+   "model_feature": "Flow Duration",
+   "unit": "microseconds",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Flow Duration",
+    "cicids2017": "Flow Duration",
+    "cicflowmeter_v4": "Flow Duration"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Flow Duration <= 120000000 us",
+    "match": 2830743,
+    "total": 2830743,
+    "ratio": 1.0
+   },
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 3,
+   "model_feature": "Total Fwd Packets",
+   "unit": "packets",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Tot Fwd Pkts",
+    "cicids2017": "Total Fwd Packets",
+    "cicflowmeter_v4": "Total Fwd Packet"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 4,
+   "model_feature": "Total Backward Packets",
+   "unit": "packets",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Tot Bwd Pkts",
+    "cicids2017": "Total Backward Packets",
+    "cicflowmeter_v4": "Total Bwd packets"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 5,
+   "model_feature": "Total Length of Fwd Packets",
+   "unit": "bytes",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "TotLen Fwd Pkts",
+    "cicids2017": "Total Length of Fwd Packets",
+    "cicflowmeter_v4": "Total Length of Fwd Packet"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 6,
+   "model_feature": "Total Length of Bwd Packets",
+   "unit": "bytes",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "TotLen Bwd Pkts",
+    "cicids2017": "Total Length of Bwd Packets",
+    "cicflowmeter_v4": "Total Length of Bwd Packet"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 7,
+   "model_feature": "Fwd Packet Length Max",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Fwd Pkt Len Max",
+    "cicids2017": "Fwd Packet Length Max",
+    "cicflowmeter_v4": "Fwd Packet Length Max"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 8,
+   "model_feature": "Fwd Packet Length Min",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Fwd Pkt Len Min",
+    "cicids2017": "Fwd Packet Length Min",
+    "cicflowmeter_v4": "Fwd Packet Length Min"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 9,
+   "model_feature": "Fwd Packet Length Mean",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Fwd Pkt Len Mean",
+    "cicids2017": "Fwd Packet Length Mean",
+    "cicflowmeter_v4": "Fwd Packet Length Mean"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Fwd Packet Length Mean == TotFwdBytes/n",
+    "match": 2830742,
+    "total": 2830743,
+    "ratio": 1.0
+   },
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 10,
+   "model_feature": "Fwd Packet Length Std",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Fwd Pkt Len Std",
+    "cicids2017": "Fwd Packet Length Std",
+    "cicflowmeter_v4": "Fwd Packet Length Std"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 11,
+   "model_feature": "Bwd Packet Length Max",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Bwd Pkt Len Max",
+    "cicids2017": "Bwd Packet Length Max",
+    "cicflowmeter_v4": "Bwd Packet Length Max"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 12,
+   "model_feature": "Bwd Packet Length Min",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Bwd Pkt Len Min",
+    "cicids2017": "Bwd Packet Length Min",
+    "cicflowmeter_v4": "Bwd Packet Length Min"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 13,
+   "model_feature": "Bwd Packet Length Mean",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Bwd Pkt Len Mean",
+    "cicids2017": "Bwd Packet Length Mean",
+    "cicflowmeter_v4": "Bwd Packet Length Mean"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 14,
+   "model_feature": "Bwd Packet Length Std",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Bwd Pkt Len Std",
+    "cicids2017": "Bwd Packet Length Std",
+    "cicflowmeter_v4": "Bwd Packet Length Std"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 15,
+   "model_feature": "Flow Bytes/s",
+   "unit": "bytes/s",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Flow Byts/s",
+    "cicids2017": "Flow Bytes/s",
+    "cicflowmeter_v4": "Flow Bytes/s"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Flow Bytes/s == bytes/(dur/1e6)",
+    "match": 2804417,
+    "total": 2827761,
+    "ratio": 0.991745
+   },
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 16,
+   "model_feature": "Flow Packets/s",
+   "unit": "packets/s",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Flow Pkts/s",
+    "cicids2017": "Flow Packets/s",
+    "cicflowmeter_v4": "Flow Packets/s"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Flow Packets/s == n/(dur/1e6)",
+    "match": 2827761,
+    "total": 2827761,
+    "ratio": 1.0
+   },
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 17,
+   "model_feature": "Flow IAT Mean",
+   "unit": "microseconds",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Flow IAT Mean",
+    "cicids2017": "Flow IAT Mean",
+    "cicflowmeter_v4": "Flow IAT Mean"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Flow IAT Mean == dur/(n-1)",
+    "match": 2791789,
+    "total": 2830743,
+    "ratio": 0.986239
+   },
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 18,
+   "model_feature": "Flow IAT Std",
+   "unit": "microseconds",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Flow IAT Std",
+    "cicids2017": "Flow IAT Std",
+    "cicflowmeter_v4": "Flow IAT Std"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 19,
+   "model_feature": "Flow IAT Max",
+   "unit": "microseconds",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Flow IAT Max",
+    "cicids2017": "Flow IAT Max",
+    "cicflowmeter_v4": "Flow IAT Max"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 20,
+   "model_feature": "Flow IAT Min",
+   "unit": "microseconds",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Flow IAT Min",
+    "cicids2017": "Flow IAT Min",
+    "cicflowmeter_v4": "Flow IAT Min"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 21,
+   "model_feature": "Fwd IAT Total",
+   "unit": "microseconds",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Fwd IAT Tot",
+    "cicids2017": "Fwd IAT Total",
+    "cicflowmeter_v4": "Fwd IAT Total"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 22,
+   "model_feature": "Fwd IAT Mean",
+   "unit": "microseconds",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Fwd IAT Mean",
+    "cicids2017": "Fwd IAT Mean",
+    "cicflowmeter_v4": "Fwd IAT Mean"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 23,
+   "model_feature": "Fwd IAT Std",
+   "unit": "microseconds",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Fwd IAT Std",
+    "cicids2017": "Fwd IAT Std",
+    "cicflowmeter_v4": "Fwd IAT Std"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 24,
+   "model_feature": "Fwd IAT Max",
+   "unit": "microseconds",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Fwd IAT Max",
+    "cicids2017": "Fwd IAT Max",
+    "cicflowmeter_v4": "Fwd IAT Max"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 25,
+   "model_feature": "Fwd IAT Min",
+   "unit": "microseconds",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Fwd IAT Min",
+    "cicids2017": "Fwd IAT Min",
+    "cicflowmeter_v4": "Fwd IAT Min"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 26,
+   "model_feature": "Bwd IAT Total",
+   "unit": "microseconds",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Bwd IAT Tot",
+    "cicids2017": "Bwd IAT Total",
+    "cicflowmeter_v4": "Bwd IAT Total"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 27,
+   "model_feature": "Bwd IAT Mean",
+   "unit": "microseconds",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Bwd IAT Mean",
+    "cicids2017": "Bwd IAT Mean",
+    "cicflowmeter_v4": "Bwd IAT Mean"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 28,
+   "model_feature": "Bwd IAT Std",
+   "unit": "microseconds",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Bwd IAT Std",
+    "cicids2017": "Bwd IAT Std",
+    "cicflowmeter_v4": "Bwd IAT Std"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 29,
+   "model_feature": "Bwd IAT Max",
+   "unit": "microseconds",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Bwd IAT Max",
+    "cicids2017": "Bwd IAT Max",
+    "cicflowmeter_v4": "Bwd IAT Max"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 30,
+   "model_feature": "Bwd IAT Min",
+   "unit": "microseconds",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Bwd IAT Min",
+    "cicids2017": "Bwd IAT Min",
+    "cicflowmeter_v4": "Bwd IAT Min"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 31,
+   "model_feature": "Fwd PSH Flags",
+   "unit": "flag of first packet (0/1)",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Fwd PSH Flags",
+    "cicids2017": "Fwd PSH Flags",
+    "cicflowmeter_v4": "Fwd PSH Flags"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Fwd PSH Flags == 'SYN Flag Count' column",
+    "match": 2830743,
+    "total": 2830743,
+    "ratio": 1.0
+   },
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 32,
+   "model_feature": "Fwd URG Flags",
+   "unit": "flag of first packet (0/1)",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Fwd URG Flags",
+    "cicids2017": "Fwd URG Flags",
+    "cicflowmeter_v4": "Fwd URG Flags"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Fwd URG Flags == 'CWE Flag Count' column",
+    "match": 2830743,
+    "total": 2830743,
+    "ratio": 1.0
+   },
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 33,
+   "model_feature": "Fwd Header Length",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Fwd Header Len",
+    "cicids2017": "Fwd Header Length",
+    "cicflowmeter_v4": "Fwd Header Length"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "note": "UDP dùng độ dài header TCP gần nhất (mô phỏng lỗi trong dataset).",
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 34,
+   "model_feature": "Bwd Header Length",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Bwd Header Len",
+    "cicids2017": "Bwd Header Length",
+    "cicflowmeter_v4": "Bwd Header Length"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "note": "UDP dùng độ dài header TCP gần nhất (mô phỏng lỗi trong dataset).",
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 35,
+   "model_feature": "Fwd Packets/s",
+   "unit": "packets/s",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Fwd Pkts/s",
+    "cicids2017": "Fwd Packets/s",
+    "cicflowmeter_v4": "Fwd Packets/s"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Fwd Packets/s == fwd/(dur/1e6)",
+    "match": 2827761,
+    "total": 2827761,
+    "ratio": 1.0
+   },
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 36,
+   "model_feature": "Bwd Packets/s",
+   "unit": "packets/s",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Bwd Pkts/s",
+    "cicids2017": "Bwd Packets/s",
+    "cicflowmeter_v4": "Bwd Packets/s"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Bwd Packets/s == bwd/(dur/1e6)",
+    "match": 2827761,
+    "total": 2827761,
+    "ratio": 1.0
+   },
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 37,
+   "model_feature": "Min Packet Length",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Pkt Len Min",
+    "cicids2017": "Min Packet Length",
+    "cicflowmeter_v4": "Packet Length Min"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 38,
+   "model_feature": "Max Packet Length",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Pkt Len Max",
+    "cicids2017": "Max Packet Length",
+    "cicflowmeter_v4": "Packet Length Max"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 39,
+   "model_feature": "Packet Length Mean",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Pkt Len Mean",
+    "cicids2017": "Packet Length Mean",
+    "cicflowmeter_v4": "Packet Length Mean"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 40,
+   "model_feature": "Packet Length Std",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Pkt Len Std",
+    "cicids2017": "Packet Length Std",
+    "cicflowmeter_v4": "Packet Length Std"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 41,
+   "model_feature": "Packet Length Variance",
+   "unit": "bytes^2",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Pkt Len Var",
+    "cicids2017": "Packet Length Variance",
+    "cicflowmeter_v4": "Packet Length Variance"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 42,
+   "model_feature": "FIN Flag Count",
+   "unit": "flag of first packet (0/1)",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "FIN Flag Cnt",
+    "cicids2017": "FIN Flag Count",
+    "cicflowmeter_v4": "RST Flag Count"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "true_meaning": "RST flag of the first packet",
+   "note": "Tên cột trong dataset sai do thứ tự HashMap; mô hình đã học theo cột sai tên này.",
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 43,
+   "model_feature": "SYN Flag Count",
+   "unit": "flag of first packet (0/1)",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "SYN Flag Cnt",
+    "cicids2017": "SYN Flag Count",
+    "cicflowmeter_v4": "PSH Flag Count"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Fwd PSH Flags == 'SYN Flag Count' column",
+    "match": 2830743,
+    "total": 2830743,
+    "ratio": 1.0
+   },
+   "true_meaning": "PSH flag of the first packet",
+   "note": "Tên cột trong dataset sai do thứ tự HashMap; mô hình đã học theo cột sai tên này.",
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 44,
+   "model_feature": "RST Flag Count",
+   "unit": "flag of first packet (0/1)",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "RST Flag Cnt",
+    "cicids2017": "RST Flag Count",
+    "cicflowmeter_v4": "ECE Flag Count"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "true_meaning": "ECE flag of the first packet",
+   "note": "Tên cột trong dataset sai do thứ tự HashMap; mô hình đã học theo cột sai tên này.",
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 45,
+   "model_feature": "PSH Flag Count",
+   "unit": "flag of first packet (0/1)",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "PSH Flag Cnt",
+    "cicids2017": "PSH Flag Count",
+    "cicflowmeter_v4": "SYN Flag Count"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "true_meaning": "SYN flag of the first packet",
+   "note": "Tên cột trong dataset sai do thứ tự HashMap; mô hình đã học theo cột sai tên này.",
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 46,
+   "model_feature": "ACK Flag Count",
+   "unit": "flag of first packet (0/1)",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "ACK Flag Cnt",
+    "cicids2017": "ACK Flag Count",
+    "cicflowmeter_v4": "ACK Flag Count"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "true_meaning": "ACK flag of the first packet",
+   "note": "Tên cột trong dataset sai do thứ tự HashMap; mô hình đã học theo cột sai tên này.",
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 47,
+   "model_feature": "URG Flag Count",
+   "unit": "flag of first packet (0/1)",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "URG Flag Cnt",
+    "cicids2017": "URG Flag Count",
+    "cicflowmeter_v4": "FIN Flag Count"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "true_meaning": "FIN flag of the first packet",
+   "note": "Tên cột trong dataset sai do thứ tự HashMap; mô hình đã học theo cột sai tên này.",
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 48,
+   "model_feature": "CWE Flag Count",
+   "unit": "flag of first packet (0/1)",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "CWE Flag Count",
+    "cicids2017": "CWE Flag Count",
+    "cicflowmeter_v4": "URG Flag Count"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Fwd URG Flags == 'CWE Flag Count' column",
+    "match": 2830743,
+    "total": 2830743,
+    "ratio": 1.0
+   },
+   "true_meaning": "URG flag of the first packet",
+   "note": "Tên cột trong dataset sai do thứ tự HashMap; mô hình đã học theo cột sai tên này.",
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 49,
+   "model_feature": "ECE Flag Count",
+   "unit": "flag of first packet (0/1)",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "ECE Flag Cnt",
+    "cicids2017": "ECE Flag Count",
+    "cicflowmeter_v4": "CWR Flag Count"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "true_meaning": "CWR flag of the first packet",
+   "note": "Tên cột trong dataset sai do thứ tự HashMap; mô hình đã học theo cột sai tên này.",
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 50,
+   "model_feature": "Down/Up Ratio",
+   "unit": "integer ratio",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Down/Up Ratio",
+    "cicids2017": "Down/Up Ratio",
+    "cicflowmeter_v4": "Down/Up Ratio"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Down/Up Ratio == floor(bwd/fwd)",
+    "match": 2830743,
+    "total": 2830743,
+    "ratio": 1.0
+   },
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 51,
+   "model_feature": "Average Packet Size",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Pkt Size Avg",
+    "cicids2017": "Average Packet Size",
+    "cicflowmeter_v4": "Average Packet Size"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Average Packet Size == PktLenMean*(n+1)/n",
+    "match": 2830743,
+    "total": 2830743,
+    "ratio": 1.0
+   },
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 52,
+   "model_feature": "Avg Fwd Segment Size",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Fwd Seg Size Avg",
+    "cicids2017": "Avg Fwd Segment Size",
+    "cicflowmeter_v4": "Fwd Segment Size Avg"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Avg Fwd Segment Size == Fwd Packet Length Mean",
+    "match": 2830742,
+    "total": 2830743,
+    "ratio": 1.0
+   },
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 53,
+   "model_feature": "Avg Bwd Segment Size",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Bwd Seg Size Avg",
+    "cicids2017": "Avg Bwd Segment Size",
+    "cicflowmeter_v4": "Bwd Segment Size Avg"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Avg Bwd Segment Size == Bwd Packet Length Mean",
+    "match": 2830681,
+    "total": 2830743,
+    "ratio": 0.999978
+   },
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 54,
+   "model_feature": "Fwd Header Length.1",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Fwd Header Len",
+    "cicids2017": "Fwd Header Length.1",
+    "cicflowmeter_v4": "Fwd Header Length"
+   },
+   "rule": "copy_of:Fwd Header Length",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Fwd Header Length.1 == Fwd Header Length",
+    "match": 2830743,
+    "total": 2830743,
+    "ratio": 1.0
+   },
+   "note": "UDP dùng độ dài header TCP gần nhất (mô phỏng lỗi trong dataset).",
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 55,
+   "model_feature": "Subflow Fwd Packets",
+   "unit": "packets",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Subflow Fwd Pkts",
+    "cicids2017": "Subflow Fwd Packets",
+    "cicflowmeter_v4": "Subflow Fwd Packets"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Subflow Fwd Packets == Total Fwd Packets",
+    "match": 2830743,
+    "total": 2830743,
+    "ratio": 1.0
+   },
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 56,
+   "model_feature": "Subflow Fwd Bytes",
+   "unit": "bytes",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Subflow Fwd Byts",
+    "cicids2017": "Subflow Fwd Bytes",
+    "cicflowmeter_v4": "Subflow Fwd Bytes"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Subflow Fwd Bytes == Total Length of Fwd Packets",
+    "match": 2830742,
+    "total": 2830743,
+    "ratio": 1.0
+   },
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 57,
+   "model_feature": "Subflow Bwd Packets",
+   "unit": "packets",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Subflow Bwd Pkts",
+    "cicids2017": "Subflow Bwd Packets",
+    "cicflowmeter_v4": "Subflow Bwd Packets"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Subflow Bwd Packets == Total Backward Packets",
+    "match": 2830743,
+    "total": 2830743,
+    "ratio": 1.0
+   },
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 58,
+   "model_feature": "Subflow Bwd Bytes",
+   "unit": "bytes",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Subflow Bwd Byts",
+    "cicids2017": "Subflow Bwd Bytes",
+    "cicflowmeter_v4": "Subflow Bwd Bytes"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "dataset_evidence": {
+    "check": "Subflow Bwd Bytes == Total Length of Bwd Packets",
+    "match": 2830597,
+    "total": 2830743,
+    "ratio": 0.999948
+   },
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 59,
+   "model_feature": "Init_Win_bytes_forward",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Init Fwd Win Byts",
+    "cicids2017": "Init_Win_bytes_forward",
+    "cicflowmeter_v4": "FWD Init Win Bytes"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 60,
+   "model_feature": "Init_Win_bytes_backward",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Init Bwd Win Byts",
+    "cicids2017": "Init_Win_bytes_backward",
+    "cicflowmeter_v4": "Bwd Init Win Bytes"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 61,
+   "model_feature": "act_data_pkt_fwd",
+   "unit": "packets",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Fwd Act Data Pkts",
+    "cicids2017": "act_data_pkt_fwd",
+    "cicflowmeter_v4": "Fwd Act Data Pkts"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 62,
+   "model_feature": "min_seg_size_forward",
+   "unit": "bytes",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Fwd Seg Size Min",
+    "cicids2017": "min_seg_size_forward",
+    "cicflowmeter_v4": "Fwd Seg Size Min"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "note": "UDP dùng độ dài header TCP gần nhất (mô phỏng lỗi trong dataset).",
+   "v4_semantic_status": "INCOMPATIBLE"
+  },
+  {
+   "index": 63,
+   "model_feature": "Active Mean",
+   "unit": "microseconds",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Active Mean",
+    "cicids2017": "Active Mean",
+    "cicflowmeter_v4": "Active Mean"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 64,
+   "model_feature": "Active Std",
+   "unit": "microseconds",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Active Std",
+    "cicids2017": "Active Std",
+    "cicflowmeter_v4": "Active Std"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 65,
+   "model_feature": "Active Max",
+   "unit": "microseconds",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Active Max",
+    "cicids2017": "Active Max",
+    "cicflowmeter_v4": "Active Max"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 66,
+   "model_feature": "Active Min",
+   "unit": "microseconds",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Active Min",
+    "cicids2017": "Active Min",
+    "cicflowmeter_v4": "Active Min"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 67,
+   "model_feature": "Idle Mean",
+   "unit": "microseconds",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Idle Mean",
+    "cicids2017": "Idle Mean",
+    "cicflowmeter_v4": "Idle Mean"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 68,
+   "model_feature": "Idle Std",
+   "unit": "microseconds",
+   "dataset_dtype": "float64",
+   "sources": {
+    "cfm_a26aae2": "Idle Std",
+    "cicids2017": "Idle Std",
+    "cicflowmeter_v4": "Idle Std"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 69,
+   "model_feature": "Idle Max",
+   "unit": "microseconds",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Idle Max",
+    "cicids2017": "Idle Max",
+    "cicflowmeter_v4": "Idle Max"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  },
+  {
+   "index": 70,
+   "model_feature": "Idle Min",
+   "unit": "microseconds",
+   "dataset_dtype": "int64",
+   "sources": {
+    "cfm_a26aae2": "Idle Min",
+    "cicids2017": "Idle Min",
+    "cicflowmeter_v4": "Idle Min"
+   },
+   "rule": "rename",
+   "schema_status": "SCHEMA_MATCH",
+   "semantic_status": "UNVERIFIED",
+   "semantic_reason": "Chưa đối chiếu giá trị với PCAP gốc CIC-IDS2017 (Test 05 bị chặn).",
+   "v4_semantic_status": "UNVERIFIED"
+  }
+ ]
+}
